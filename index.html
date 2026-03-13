@@ -4,68 +4,210 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy – Muslim App</title>
+  <meta name="description" content="Official Privacy Policy for Muslim App by EL MARINI APP. Learn how data is handled, stored, and protected.">
   <style>
+    :root {
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #1a2230;
+      --muted: #5f6b7a;
+      --line: #e6e9ee;
+      --primary: #0f766e;
+      --primary-soft: #e8f5f2;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: Arial, sans-serif;
       margin: 0;
-      padding: 40px;
-      background: #f7f7f7;
-      color: #333;
+      padding: 32px 16px;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(15, 118, 110, 0.10), transparent 28%),
+        radial-gradient(circle at 85% 15%, rgba(11, 101, 194, 0.08), transparent 24%),
+        radial-gradient(circle at 50% 85%, rgba(16, 185, 129, 0.06), transparent 30%),
+        linear-gradient(180deg, #f8fafc 0%, #f3f4f6 45%, #eef2f7 100%);
+      color: var(--text);
       line-height: 1.7;
     }
+
     .container {
       max-width: 960px;
       margin: auto;
-      background: #ffffff;
-      padding: 40px;
-      border-radius: 12px;
-      border: 1px solid #ddd;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      padding: 40px 32px;
+      border-radius: 18px;
+      border: 1px solid rgba(230, 233, 238, 0.9);
       box-sizing: border-box;
+      box-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
     }
-    h1, h2, h3 {
-      color: #222;
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
     }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .brand-subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
     .lang-switch {
-      text-align: right;
-      margin-bottom: 20px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
     }
+
     .lang-switch button {
-      padding: 8px 14px;
-      border: 1px solid #999;
-      background: #fff;
+      padding: 9px 14px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.9);
       cursor: pointer;
-      border-radius: 6px;
-      margin-left: 10px;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: all 0.2s ease;
       font-size: 14px;
     }
+
+    .lang-switch button:hover {
+      background: #f8fafc;
+      border-color: #d7dde7;
+    }
+
     .section {
       display: none;
     }
+
     .section.active {
       display: block;
     }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(248, 255, 254, 0.95) 0%, rgba(238, 248, 246, 0.95) 100%);
+      border: 1px solid #dcefeb;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 28px;
+      box-shadow: 0 8px 24px rgba(15, 118, 110, 0.05);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #cde9e3;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h1, h2, h3 {
+      color: #222;
+    }
+
+    h1 {
+      margin: 0 0 12px 0;
+      font-size: 32px;
+      line-height: 1.2;
+      color: #0f172a;
+    }
+
+    h2 {
+      color: #111827;
+      border-bottom: 2px solid #eef2f7;
+      padding-bottom: 10px;
+      margin-top: 34px;
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    p {
+      margin: 0 0 14px 0;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 6px;
+    }
+
     ul {
       padding-left: 22px;
     }
+
+    li {
+      margin-bottom: 8px;
+    }
+
     a {
       color: #1a73e8;
       text-decoration: none;
     }
+
     a:hover {
       text-decoration: underline;
     }
+
     .note {
-      background: #f3f6fb;
+      background: rgba(243, 246, 251, 0.95);
       border: 1px solid #d9e3f0;
-      padding: 14px 16px;
-      border-radius: 8px;
+      padding: 16px 18px;
+      border-radius: 10px;
       margin: 18px 0;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.03);
     }
+
+    .divider {
+      height: 1px;
+      background: var(--line);
+      margin: 32px 0;
+    }
+
     footer {
-      margin-top: 40px;
+      margin-top: 18px;
       font-size: 14px;
       text-align: center;
-      color: #777;
+      color: #64748b;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 24px 18px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .brand-title {
+        font-size: 24px;
+      }
     }
   </style>
 </head>
@@ -73,17 +215,26 @@
 
 <div class="container">
 
-  <div class="lang-switch">
-    <button onclick="switchLang('fr')">🇫🇷 Français</button>
-    <button onclick="switchLang('en')">🇬🇧 English</button>
+  <div class="topbar">
+    <div class="brand">
+      <p class="brand-title">Muslim App</p>
+      <p class="brand-subtitle">Official privacy page • Clarity, transparency and respect for user privacy</p>
+    </div>
+
+    <div class="lang-switch">
+      <button onclick="switchLang('fr')">🇫🇷 Français</button>
+      <button onclick="switchLang('en')">🇬🇧 English</button>
+    </div>
   </div>
 
-  <!-- ================= FRENCH VERSION ================= -->
   <div id="fr" class="section active">
 
-    <h1>Politique de Confidentialité – Muslim App</h1>
-    <p><strong>Développeur :</strong> EL MARINI APP — Muslim App Developer</p>
-    <p><strong>Dernière mise à jour :</strong> 2025</p>
+    <div class="hero">
+      <div class="badge">Page officielle</div>
+      <h1>Politique de Confidentialité – Muslim App</h1>
+      <p class="meta"><strong>Développeur :</strong> EL MARINI APP — Muslim App Developer</p>
+      <p class="meta"><strong>Dernière mise à jour :</strong> 2025</p>
+    </div>
 
     <h2>1. Introduction</h2>
     <p>
@@ -271,12 +422,14 @@
 
   </div>
 
-  <!-- ================= ENGLISH VERSION ================= -->
   <div id="en" class="section">
 
-    <h1>Privacy Policy – Muslim App</h1>
-    <p><strong>Developer:</strong> EL MARINI APP — Muslim App Developer</p>
-    <p><strong>Last updated:</strong> 2025</p>
+    <div class="hero">
+      <div class="badge">Official page</div>
+      <h1>Privacy Policy – Muslim App</h1>
+      <p class="meta"><strong>Developer:</strong> EL MARINI APP — Muslim App Developer</p>
+      <p class="meta"><strong>Last updated:</strong> 2025</p>
+    </div>
 
     <h2>1. Introduction</h2>
     <p>
@@ -464,6 +617,7 @@
   function switchLang(lang) {
     document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
     document.getElementById(lang).classList.add('active');
+    document.documentElement.lang = lang;
   }
 </script>
 
